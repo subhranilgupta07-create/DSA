@@ -1,12 +1,11 @@
 import java.util.*;
-public class UniqueSubsequenceRec
-{
+public class UniqueSubsequenceRec{
     public static void main(String[] args)
     {
         Scanner in = new Scanner(System.in);
         String str = in.nextLine();
         HashSet<String> set = new HashSet<>();
-        printSubsequences(str, 0, "");
+        printSubsequences(str, 0, "" , set);
         in.close();
     }
     public static void printSubsequences(String str, int idx, String newStr, HashSet<String> set)
